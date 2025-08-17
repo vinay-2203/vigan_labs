@@ -1,0 +1,41 @@
+.features-container {
+  width: 100%;
+  /* margin-left: auto; */
+  margin-right: auto;
+  max-width: 90%; /* mobile ke liye by default */
+}
+
+@media (min-width: 768px) {
+  .features-container {
+    max-width: 60rem; /* tablets */
+  }
+}
+
+@media (min-width: 1024px) {
+  .features-container {
+    max-width: 70rem; /* laptops */
+  }
+}
+
+@media (min-width: 1280px) {
+  .features-container {
+    max-width: 60rem; /* Mac screens */
+  }
+}
+
+@media (min-width: 1536px) {
+  .features-container {
+    max-width: 85rem; /* ultra-wide */
+  }
+}
+.features-container .right-card-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+
+.cnc-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
